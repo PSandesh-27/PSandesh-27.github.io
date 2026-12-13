@@ -92,12 +92,15 @@ section[id] {
   }
 }
 .card {
-        background-color: #E0F2FE;
-        width: 1000px;
-        margin: 40px auto;
-        padding: 30px;
-        border-radius: 12px;
-        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12); }  
+  background-color: #E0F2FE;
+  width: 92%;
+  max-width: 1000px;
+  box-sizing: border-box;
+  margin: 28px auto;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}  
     .hero-header {
         display: flex;
         justify-content: space-between;
